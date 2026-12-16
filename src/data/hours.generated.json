@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T00:58:10+00:00",
+  "generated": "2026-12-16T15:53:24+00:00",
   "places": {
     "alt-sat-hacken": {
       "week": [
@@ -372,14 +372,14 @@
     "wed-deewan": {
       "week": [
         null,
-        "11:00-23:00",
-        "11:00-23:00",
+        null,
+        null,
         "11:00-23:00",
         "11:00-23:00",
         "11:00-23:00",
         "11:00-23:00"
       ],
-      "human": "Wed 11:00-23:00 · Thu 11:00-23:00 · Fri 11:00-23:00 · Sat 11:00-23:00 · Sun Closed · Mon 11:00-23:00 · Tue 11:00-23:00",
+      "human": "Wed 11:00-23:00 · Thu 11:00-23:00 · Fri 11:00-23:00 · Sat 11:00-23:00 · Sun Closed · Mon Closed · Tue Closed",
       "google_name": "Der Wiener Deewan",
       "address": "Liechtensteinstraße 10, 1090 Wien, Österreich",
       "closed_permanently": false,
@@ -579,19 +579,19 @@
     },
     "map-st-stephen-s-cathedral": {
       "week": [
-        "13:00-16:30",
+        "07:00-22:00",
         "06:00-22:00",
         "06:00-22:00",
+        "09:00-16:30",
+        "09:00-16:30",
         "06:00-22:00",
-        "06:00-22:00",
-        "06:00-22:00",
-        "09:00-16:30"
+        "06:00-22:00"
       ],
-      "human": "Sat 06:00-22:00 · Sun 07:00-22:00 · Mon 06:00-22:00 · Tue 06:00-22:00 · Wed 06:00-22:00 · Thu 06:00-22:00 · Fri 06:00-22:00 · Sat 09:00-11:30, 13:00-16:30 · Sun 13:00-16:30",
+      "human": "Wed 06:00-22:00 · Thu 06:00-22:00 · Fri 06:00-22:00 · Sat 06:00-22:00 · Sun 07:00-22:00 · Mon 06:00-22:00 · Tue 06:00-22:00 · Wed 09:00-11:30, 13:00-16:30 · Thu 09:00-11:30, 13:00-16:30",
       "google_name": "Domkirche St. Stephan",
       "address": "Stephansplatz 3, 1010 Wien, Österreich",
       "closed_permanently": false,
-      "checked": "2026-12-12"
+      "checked": "2026-12-16"
     },
     "map-vienna-city-hall": {
       "week": [
@@ -787,17 +787,17 @@
     },
     "map-albertina": {
       "week": [
-        "10:00-18:00",
-        "10:00-18:00",
-        "10:00-18:00",
-        "10:00-21:00",
-        "10:00-18:00",
-        "10:00-21:00",
-        "10:00-18:00"
+        "10:00-20:00",
+        "10:00-20:00",
+        "10:00-20:00",
+        "10:00-20:00",
+        "10:00-20:00",
+        "10:00-20:00",
+        "10:00-20:00"
       ],
-      "human": "Wed 10:00-21:00 · Thu 10:00-18:00 · Fri 10:00-21:00 · Sat 10:00-18:00 · Sun 10:00-18:00 · Mon 10:00-18:00 · Tue 10:00-18:00",
+      "human": "Wed 10:00-20:00 · Thu 10:00-20:00 · Fri 10:00-20:00 · Sat 10:00-20:00 · Sun 10:00-20:00 · Mon 10:00-20:00 · Tue 10:00-20:00",
       "google_name": null,
-      "address": "Albertinapl. 1, 1010 Wien, Österreich",
+      "address": "Habsburgergasse 10A, 1010 Wien, Österreich",
       "closed_permanently": false,
       "checked": "2026-12-16"
     },
@@ -1227,11 +1227,11 @@
         "08:00-04:00",
         "08:00-04:00"
       ],
-      "human": "Sun 08:00-04:00 · Mon 08:00-04:00 · Tue 08:00-04:00 · Wed 08:00-04:00 · Thu 08:00-04:00 · Fri 08:00-04:00 · Sat 08:00-04:00",
+      "human": "Wed 08:00-04:00 · Thu 08:00-04:00 · Fri 08:00-04:00 · Sat 08:00-04:00 · Sun 08:00-04:00 · Mon 08:00-04:00 · Tue 08:00-04:00",
       "google_name": "Bitzinger",
       "address": "Albertinapl. 1, 1010 Wien, Österreich",
       "closed_permanently": false,
-      "checked": "2026-12-13"
+      "checked": "2026-12-16"
     },
     "map-zw-lf-apostelkeller": {
       "week": [
@@ -1286,12 +1286,12 @@
         "12:00-01:00",
         "12:00-01:00",
         "12:00-01:00",
-        "12:00-01:00",
+        "17:00-01:00",
         "12:00-02:00",
         "12:00-02:00",
         "12:00-02:00"
       ],
-      "human": "Wed 12:00-01:00 · Thu 12:00-02:00 · Fri 12:00-02:00 · Sat 12:00-02:00 · Sun 12:00-01:00 · Mon 12:00-01:00 · Tue 12:00-01:00",
+      "human": "Wed 17:00-01:00 · Thu 12:00-02:00 · Fri 12:00-02:00 · Sat 12:00-02:00 · Sun 12:00-01:00 · Mon 12:00-01:00 · Tue 12:00-01:00",
       "google_name": "Lamée Rooftop",
       "address": "Lichtensteg 2, 1010 Wien, Österreich",
       "closed_permanently": false,
@@ -1467,11 +1467,11 @@
         "16:00-02:00",
         "16:00-02:00"
       ],
-      "human": "Tue 16:00-01:00 · Wed 16:00-01:00 · Thu 16:00-01:00 · Fri 16:00-02:00 · Sat 16:00-02:00 · Sun 16:00-01:00 · Mon 16:00-01:00 · Wed 06:30-10:30 · Thu 06:30-10:30",
+      "human": "Wed 16:00-01:00 · Thu 16:00-01:00 · Fri 16:00-02:00 · Sat 16:00-02:00 · Sun 16:00-01:00 · Mon 16:00-01:00 · Tue 16:00-01:00 · Wed 06:30-10:30 · Thu 06:30-10:30",
       "google_name": "DAS LOFT restaurant",
       "address": "Praterstraße 1, 1020 Wien, Österreich",
       "closed_permanently": false,
-      "checked": "2026-12-01"
+      "checked": "2026-12-16"
     },
     "sun-belvedere-gardens": {
       "week": [
@@ -1653,17 +1653,17 @@
       "week": [
         "09:00-18:00",
         "09:00-18:00",
-        "09:00-17:30",
-        "09:00-17:30",
         "09:00-18:00",
+        "09:00-17:30",
+        "09:00-17:30",
         "09:00-18:00",
         "09:00-18:00"
       ],
-      "human": "Tue 09:00-18:00 · Wed 09:00-18:00 · Thu 09:00-18:00 · Fri 09:00-18:00 · Sat 09:00-18:00 · Sun 09:00-18:00 · Mon 09:00-18:00 · Tue 09:00-17:30 · Wed 09:00-17:30",
+      "human": "Wed 09:00-18:00 · Thu 09:00-18:00 · Fri 09:00-18:00 · Sat 09:00-18:00 · Sun 09:00-18:00 · Mon 09:00-18:00 · Tue 09:00-18:00 · Wed 09:00-17:30 · Thu 09:00-17:30",
       "google_name": "Schloss Belvedere",
       "address": "1030 Wien, Österreich",
       "closed_permanently": false,
-      "checked": "2026-12-08"
+      "checked": "2026-12-16"
     },
     "map-leopold-museum": {
       "week": [
@@ -1780,18 +1780,18 @@
     "wed-wrenkh": {
       "week": [
         "17:00-23:00",
-        "11:00-22:00",
-        "11:00-22:00",
         "11:00-23:00",
         "11:00-23:00",
+        "11:00-22:00",
+        "11:00-22:00",
         "11:00-23:00",
         "12:00-23:00"
       ],
-      "human": "Mon 11:00-23:00 · Tue 11:00-23:00 · Wed 11:00-23:00 · Thu 11:00-23:00 · Fri 11:00-23:00 · Sat 12:00-23:00 · Sun 17:00-23:00 · Mon 11:00-22:00 · Tue 11:00-22:00",
+      "human": "Wed 11:00-23:00 · Thu 11:00-23:00 · Fri 11:00-23:00 · Sat 12:00-23:00 · Sun 17:00-23:00 · Mon 11:00-23:00 · Tue 11:00-23:00 · Wed 11:00-22:00 · Thu 11:00-22:00",
       "google_name": "Restaurant Wrenkh Wiener Kochsalon",
       "address": "Bauernmarkt 10, 1010 Wien, Österreich",
       "closed_permanently": false,
-      "checked": "2026-12-14"
+      "checked": "2026-12-16"
     },
     "alt-sat-meissl": {
       "week": [
